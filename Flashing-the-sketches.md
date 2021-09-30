@@ -1,4 +1,4 @@
-This document describes the flashing of the ESP8266 sketch to an Arduino UNO R3 with build in ESP8266 module as supplied by [robotdyn](https://robotdyn.com/) and also available on eBay. The sketch can also be flashed to a “standard” ESP8266 module  
+This document describes the flashing of the ESP8266 sketch to an Arduino UNO R3 or Mega with build in ESP8266 module as supplied by [robotdyn](https://robotdyn.com/) and also available on eBay. The sketch can also be flashed to a “standard” ESP8266 module  
 ### Preparation of the board:
 Set the all dip switches to off.
 Connect it to the PC using an USB cable.
