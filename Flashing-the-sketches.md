@@ -1,4 +1,10 @@
-This document describes the flashing of the ESP8266 sketch to an Arduino UNO R3 or Mega with build in ESP8266 module as supplied by [robotdyn](https://robotdyn.com/) and also available on eBay. The sketch can also be flashed to a “standard” ESP8266 module  
+This document describes the flashing of the ESP8266 sketch to an Arduino UNO R3 or Mega with build in ESP8266 module as supplied by [robotdyn](https://robotdyn.com/) and also available on eBay. The sketch can also be flashed to a “standard” ESP8266 module.  
+### Configuring WiFi
+The ESP8266Station firmware works in "Transparent Mode", It simply passes the data. Configuration is done by adjusting a few settings in the program before flashing. After flashing the firmware the module can be accessed by the HostName you set in the program. 
+## USB to Serial adapter
+To flash the firmware on a ESP8266 WiFi module, you need an USB to Serial adapter. I use a CP2102 or CH340 module that you can buy for less than 2$ on eBay. These modules come with a 3V3 power supply you can use to power the ESP8266 or HC-0X module for configuration (only). 
+You can use 4 (Dupont) patch cables for the connection, but I also made a breakout board for the CP2101 module having an IDC6 (flat cable) connector that fits the breakout boards I made for the HC0X and ESP8266 modules. 
+ 
 ### Preparation of the board:
 Set the all dip switches to off.
 Connect it to the PC using an USB cable.
